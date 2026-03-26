@@ -1,7 +1,7 @@
 # Proyecto_PHP
 
 ## Descripción
-Este proyecto consiste en un archivo index.php que muestra un mensaje de "Hola Mundo" junto con una imagen en pantalla. Es un ejemplo básico para comprender el funcionamiento de PHP en un entorno web.
+Este proyecto consiste en un archivo index.php que muestra un mensaje de "Hola Mundo" junto con una imagen en pantalla. Es un ejemplo básico para comprender el funcionamiento de PHP.
 
 ## Prerrequisitos
 Para ejecutar este proyecto en Ubuntu es necesario contar con:
